@@ -1,107 +1,125 @@
 
-# Day 1 - Linux Fundamentals
+# Day 1 – Linux Command Journal
 
-## Topics Covered
-- Introduction to Linux
-- Linux kernel and shell
-- Linux filesystem
-- Linux distributions
-- Terminal and command syntax
+Essential Linux commands practised during Day 1, organised by topic.
 
-## Commands Practised
-- whoami - Displays the current username.
-- pwd - Displays the current working directory.
-- date - Displays the system date and time.
-- uname - Displays kernel information.
-- hostname - Displays the system hostname.
-- ls - Lists files and directories.
-- cd - Changes the current directory.
-- mkdir - Creates a directory.
-- touch - Creates an empty file.
-- clear - Clears the terminal screen.
+## 1. System Information Commands
 
-## Practical Work
-- Accessed Ubuntu using WSL.
-- Practised basic Linux commands.
-- Created a workspace for internship tasks.
-- Documented the commands and their purposes.
+These commands help us check the current user, working directory, date and system details.
 
-## Hour 5 - Internship Workspace and Command Journal
+| Command    | Purpose                                 |
+| ---------- | --------------------------------------- |
+| `whoami`   | Displays the current username.          |
+| `pwd`      | Displays the current working directory. |
+| `date`     | Displays the current date and time.     |
+| `uname`    | Displays the kernel name.               |
+| `uname -a` | Displays detailed system information.   |
+| `hostname` | Displays the system's hostname.         |
 
-Created an internship workspace to organise Linux learning activities.
+### Practice
 
-Workspace: Linux-Internship/Day-1
+```
+whoami
+pwd
+date
+uname
+uname -a
+hostname
+```
 
-Maintained this command journal to document the commands practised and their purposes.
+## 2. Manual Pages and Help
 
-| Command | Purpose |
-|---|---|
-| mkdir -p ~/Linux-Internship/Day-1 | Creates the Day-1 directory inside the internship workspace. |
-| cd ~/Linux-Internship/Day-1 | Changes the current directory to Day-1. |
-| pwd | Displays the present working directory. |
-| ls | Lists files and directories. |
-| ls -R | Lists directory contents recursively. |
+Linux provides two ways to understand commands: manual pages (`man`) and the `--help` option.
 
-## Hour 6 - Review and Evidence
+### Difference between `man` and `--help`
 
-- Reviewed the commands and practical work completed.
-- Prepared a learning log summarising the day's activities.
-- Captured screenshots of the practical work.
-- Organised the documentation and evidence for submission.
+| `man`                                           | `--help`                                       |
+| ----------------------------------------------- | ---------------------------------------------- |
+| Opens a detailed manual page.                   | Displays a quick help summary.                 |
+| Explains usage, options and additional details. | Shows command usage and available options.     |
+| Useful for detailed learning.                   | Useful for quick reference.                    |
+| Press `q` to exit.                              | Returns to the terminal after displaying help. |
 
-## Learning Outcome
-Understood Linux fundamentals and gained practical experience with basic terminal commands, workspace creation and command documentation.
+### Commands
 
-# Day 1 - Linux Fundamentals
+| Command        | Purpose                                                      |
+| -------------- | ------------------------------------------------------------ |
+| `man uname`    | Opens the detailed manual page for `uname`.                  |
+| `uname --help` | Displays the help summary and available options for `uname`. |
 
-## Topics Covered
-- Introduction to Linux
-- Linux kernel and shell
-- Linux filesystem
-- Linux distributions
-- Terminal and command syntax
+### Practice
 
-## Commands Practised
-- whoami - Displays the current username.
-- pwd - Displays the current working directory.
-- date - Displays the system date and time.
-- uname - Displays kernel information.
-- hostname - Displays the system hostname.
-- ls - Lists files and directories.
-- cd - Changes the current directory.
-- mkdir - Creates a directory.
-- touch - Creates an empty file.
-- clear - Clears the terminal screen.
+```
+man uname
+uname --help
+```
 
-## Practical Work
-- Accessed Ubuntu using WSL.
-- Practised basic Linux commands.
-- Created a workspace for internship tasks.
-- Documented the commands and their purposes.
+**Remember:**
 
-## Hour 5 - Internship Workspace and Command Journal
+- Use `man command` to read a command's manual.
+- Use `command --help` for a quick explanation of its usage and options, where supported.
+- Press `q` to exit a manual page.
 
-Created an internship workspace to organise Linux learning activities.
+## 3. Directory and File Operations
 
-Workspace: Linux-Internship/Day-1
+These commands help us navigate directories, create folders and files, and view file contents.
 
-Maintained this command journal to document the commands practised and their purposes.
+| Command          | Purpose                                                      |
+| ---------------- | ------------------------------------------------------------ |
+| `ls`             | Lists files and directories.                                 |
+| `ls -la`         | Lists all files, including hidden files, in detailed format. |
+| `cd directory`   | Moves into the specified directory.                          |
+| `cd ..`          | Moves to the parent directory.                               |
+| `cd ~`           | Moves to the home directory.                                 |
+| `mkdir folder`   | Creates a directory.                                         |
+| `mkdir -p path`  | Creates a directory and any missing parent directories.      |
+| `touch file.txt` | Creates an empty file if it does not exist.                  |
+| `cat file.txt`   | Displays the contents of a file.                             |
 
-| Command | Purpose |
-|---|---|
-| mkdir -p ~/Linux-Internship/Day-1 | Creates the Day-1 directory inside the internship workspace. |
-| cd ~/Linux-Internship/Day-1 | Changes the current directory to Day-1. |
-| pwd | Displays the present working directory. |
-| ls | Lists files and directories. |
-| ls -R | Lists directory contents recursively. |
+### Practice
 
-## Hour 6 - Review and Evidence
+```
+mkdir practice
+cd practice
+touch notes.txt
+ls -la
+cat notes.txt
+cd ..
+```
 
-- Reviewed the commands and practical work completed.
-- Prepared a learning log summarising the day's activities.
-- Captured screenshots of the practical work.
-- Organised the documentation and evidence for submission.
+## 4. File Editing Using Vim
 
-## Learning Outcome
-Understood Linux fundamentals and gained practical experience with basic terminal commands, workspace creation and command documentation.
+Vim is a terminal-based text editor used to create and edit files.
+
+| Command / Key | Purpose                            |
+| ------------- | ---------------------------------- |
+| `vi file.txt` | Opens or creates a file using Vim. |
+| `i`           | Enters Insert Mode to type text.   |
+| `Esc`         | Returns to Command Mode.           |
+| `:w`          | Saves the file.                    |
+| `:wq`         | Saves and exits Vim.               |
+| `:q!`         | Exits without saving changes.      |
+
+### Practice
+
+```
+vi notes.txt
+```
+
+1. Press `i` to enter Insert Mode.
+2. Type your content.
+3. Press `Esc` to return to Command Mode.
+4. Type `:wq` and press Enter to save and exit.
+
+## 5. Learning Outcome
+
+- Checked user, directory, date and system information.
+- Explored Linux kernel information and hostname.
+- Understood the difference between manual pages and help options.
+- Used `man` and `--help` to learn commands.
+- Practised directory navigation and file listing.
+- Created directories and files.
+- Edited and saved files using Vim.
+
+This keeps the command journal focused on the commands you practised, with the explanations in the same order as your learning.
 
