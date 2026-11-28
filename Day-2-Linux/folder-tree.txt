@@ -1,0 +1,9 @@
+.
+├── docs
+│   └── intro.txt
+├── images
+│   └── photo.png
+└── logs
+    └── app.log
+
+4 directories, 3 files
