@@ -1,0 +1,4 @@
+ERROR Database connection failed
+ERROR Database connection failed
+ERROR Payment timeout
+WARNING Disk space low
