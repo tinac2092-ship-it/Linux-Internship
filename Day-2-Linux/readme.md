@@ -24,18 +24,48 @@ Learn how to:
 - **Absolute path:** starts from `/`, for example `/home/clementina/Linux-Internship`
 - **Relative path:** starts from the current folder, for example `practice`
 
+
 ## 3. Hours 2-3: Managing files and folders
-| Command | Purpose |
-|---|---|
-| `touch a.txt` | Create an empty file, or update its time |
-| `cp a.txt b.txt` | Copy a file |
-| `cp -r backup backup2` | Copy a folder |
-| `mv b.txt c.txt` | Rename a file |
-| `mv c.txt backup/` | Move a file |
-| `rm -i a.txt` | Delete a file after asking |
-| `rmdir folder` | Delete an empty folder |
-| `file a.txt` | Show the file type |
-| `stat a.txt` | Show size, permissions and times |
+
+## 3. Hours 2-3: Managing files and folders
+
+### touch (make an empty file)
+- `touch a.txt` : create a file, or update its time
+- `touch -c a.txt` : do not create a new file (c = no-create)
+
+### cp (copy: the original stays)
+- `cp a.txt b.txt` : copy a file
+- `cp a.txt docs/` : copy into a folder
+- `cp -r docs backup` : copy a folder and its contents (r = recursive)
+- `cp -i a.txt b.txt` : ask before replacing (i = interactive)
+- `cp -n a.txt b.txt` : never overwrite (n = no-clobber)
+- `cp -v a.txt b.txt` : show what was copied (v = verbose)
+
+### mv (move or rename)
+- `mv old.txt new.txt` : rename
+- `mv a.txt docs/` : move into the docs folder
+- `mv -i a.txt docs/` : ask before replacing (i = interactive)
+- `mv -n a.txt docs/` : never overwrite (n = no-clobber)
+- `mv -v a.txt docs/` : show what was moved (v = verbose)
+
+### rm (remove: no recycle bin)
+- `rm a.txt` : delete a file
+- `rm -i a.txt` : ask before deleting (i = interactive)
+- `rm -r docs` : delete a folder and everything inside (r = recursive)
+- `rm -f a.txt` : delete without asking (f = force)
+
+### rmdir (remove an empty folder)
+- `rmdir docs` : delete an empty folder
+- `rmdir -p a/b` : delete b, then a, if empty (p = parents)
+
+### file (type of file)
+- `file a.txt` : shows the type, for example `empty`
+
+### stat (details of a file)
+- `stat a.txt` : shows size, permissions, owner and times
+
+### Memory trick
+**i** = ask me, **n** = never overwrite, **v** = show me, **r** = everything inside, **f** = force
 
 ## 4. Hour 4: Hidden files, wildcards and Tab completion
 
