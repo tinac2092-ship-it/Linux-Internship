@@ -38,15 +38,41 @@ Learn how to:
 | `stat a.txt` | Show size, permissions and times |
 
 ## 4. Hour 4: Hidden files, wildcards and Tab completion
-- **Hidden files** start with a dot. `ls -a` shows them.
 
-| Command | Matches |
-|---|---|
-| `ls *.log` | All visible names ending in `.log` |
-| `ls file?.log` | Exactly one character after `file` |
-| `ls file[12].log` | `file1.log` or `file2.log` |
+### A. Hidden files
+A hidden file has a name that starts with a dot, such as `.secret`.
 
-- **Tab completion:** type part of a name and press **Tab** before Enter.
+```bash
+touch .secret notes.txt
+ls        # .secret is not shown
+ls -a     # .secret is shown
+```
+
+In `ls -a` output, `.` is the current folder and `..` is the folder one level up.
+
+### B. Wildcards
+Wildcards are symbols used to match file names.
+
+```bash
+touch file1.log file2.log file10.log
+ls *.log
+ls file?.log
+ls file[12].log
+```
+
+| Command | Output | Why |
+|---|---|---|
+| `ls *.log` | `file1.log file10.log file2.log` | `*` = any number of characters |
+| `ls file?.log` | `file1.log file2.log` | `?` = exactly one character, so `10` does not match |
+| `ls file[12].log` | `file1.log file2.log` | `[12]` = 1 or 2 |
+
+### C. Tab completion
+Tab completion finishes a name for you.
+
+1. `touch notes.txt` (only needed if the file doesn't already exist)
+2. Type `cat no`
+3. Press **Tab** (it becomes `cat notes.txt`)
+4. Press **Enter**
 
 ## 5. Hour 5: Lab
 I created a sample project and organized its files by type.
@@ -72,21 +98,3 @@ sample-project/
 - **I learned:** how to move between folders and create, copy, move and remove files from the terminal.
 - **I found difficult:** Tab completion, and saving a file in nano.
 - **I will practise next:** relative paths and wildcards.
-I created a sample project and organized its files by type.
-
-sample-project/
-├── docs/
-│   └── intro.txt
-├── images/
-│   └── photo.png
-└── logs/
-    └── app.log
-Hour 6: Deliverables
-Item	Contents
-folder-tree.txt	Folder tree of the sample project
-command-journal.md	Short command log
-screenshots/	Evidence of practice
-Learning log
-I learned: how to move between folders and create, copy, move and remove files from the terminal.
-I found difficult: Tab completion, and saving a file in nano.
-I will practise next: relative paths and wildcards.
