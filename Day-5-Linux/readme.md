@@ -1,5 +1,3 @@
-Final Output Files
-
 worker.sh – Sample process script.
 
 worker.log – Records worker activity.
@@ -7,6 +5,7 @@ worker.log – Records worker activity.
 ps_snapshot.txt – Captured process details using ps.
 
 top_snapshot.txt – Captured process monitoring details using top.Here is your complete Day 5 `README.md`, covering all six hours, command explanations, practical exercises, examples, important differences, DevOps applications and mentor interview questions.
+Here is your complete Day 5 `README.md`, covering all six hours, command explanations, practical exercises, examples, important differences, DevOps applications and mentor interview questions.
 
 I've kept the explanations beginner-friendly and organized, following the same learning style as your previous days.
 
@@ -24,7 +23,6 @@ Day 5 focuses on understanding Linux processes, managing background and foregrou
 - Understand Linux signals and the `kill` command.
 - Monitor disk space, RAM, CPU load and system uptime.
 - Understand services and `systemctl`.
-
 - Create, monitor, suspend, resume and terminate a sample worker process.
 - Capture command outputs and maintain practical evidence.
 
@@ -1147,4 +1145,4 @@ ls -l README.md
 
 When you're ready, I can help you create the remaining `process_notes.md` and `learning_log.md` and check your Day 5 GitHub submission.
 
-
+Review Day 5 Linux submission
