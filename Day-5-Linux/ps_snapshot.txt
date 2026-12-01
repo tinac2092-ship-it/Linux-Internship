@@ -1,0 +1,15 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24384 15408 ?        Ss   16:11   0:00 /sbin/init
+root           2  0.0  0.0   3180  2200 hvc0     Sl+  16:11   0:00 /init
+root           6  0.0  0.0   3228  2152 hvc0     Sl+  16:11   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          46  0.0  0.2  50424 16640 ?        S<s  16:11   0:00 /usr/lib/systemd/systemd-journald
+systemd+      66  0.0  0.1  22432 14432 ?        Ss   16:11   0:00 /usr/lib/systemd/systemd-resolved
+root          88  0.1  0.1  35320 12216 ?        Ss   16:11   0:01 /usr/lib/systemd/systemd-udevd
+root         141  0.0  0.0   2888  2016 ?        Ss   16:11   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         142  0.0  0.0   4472  3092 ?        Ss   16:11   0:00 /usr/sbin/cron -f -P
+message+     143  0.0  0.0   8800  5356 ?        Ss   16:11   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         147  0.0  0.3  44116 29856 ?        Ss   16:11   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         151  0.0  0.1  18436  9324 ?        Ss   16:11   0:00 /usr/lib/systemd/systemd-logind
+syslog       170  0.0  0.0 220548  6020 ?        Ssl  16:11   0:00 /usr/sbin/rsyslogd -n -iNONE
+_chrony      225  0.0  0.0  20424  6448 ?        S    16:11   0:00 /usr/sbin/chronyd -n -F 1 -x
+_chrony      251  0.0  0.0  12096  2452 ?        S    16:11   0:00 /usr/sbin/chronyd -n -F 1 -x
