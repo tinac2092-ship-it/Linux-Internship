@@ -5357,4 +5357,160 @@ Changes to be committed:
 [?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push origin main
 [?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
  [31m! [rejected]       [m main -> main (fetch first)
-[31merror: failed 
+[31merror: failed nges, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push origin main
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote changes, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git removte -v
+[?2004lgit: 'removte' is not a git command. See 'git --help'.
+
+The most similar command is
+	remote
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git remote -v
+[?2004lorigin	https://github.com/tinac2092-ship-it/Linux-Internship.git (fetch)
+origin	https://github.com/tinac2092-ship-it/Linux-Internship.git (push)
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote changes, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git add .
+[?2004l[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ f[Kgi [Kt commit -m "day 6-[7mTo https://github.co[27m[7mm[27m[7m/tinac2092-ship-it/Linux-Internship.git [27m
+[7m ! [rejected]        main -> main (fetch first)[27m
+[7merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'[27m
+[7mhint: Updates were rejected because the remote contains work that you do not[27m
+[7mhint: have locally. This is usually caused by another repository pushing to[27m
+[7mhint: the same ref. If you want to integrate the remote changes, use[27m
+[7mhint: 'git pull' before pushing again.[27m
+[7mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[27m
+[7mclementina@ClementinaImpar:~/Linux-Internship/Day-6-Linux$[27m[A[A[A[A[A[A[A[A[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[CTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' beforto push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote changes, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git removte -v
+[?2004lgit: 'removte' is not a git command. See 'git --help'.
+
+The most similar command is
+	remote
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git remote -v
+[?2004lorigin	https://github.com/tinac2092-ship-it/Linux-Internship.git (fetch)
+origin	https://github.com/tinac2092-ship-it/Linux-Internship.git (push)
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote changes, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git add .
+[?2004l[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ f[Kgi [Kt commit -m "day 6-[7mTo https://github.co[27m[7mm[27m[7m/tinac2092-ship-it/Linux-Internship.git [27m
+[7m ! [rejected]        main -> main (fetch first)[27m
+[7merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'[27m
+[7mhint: Updates were rejected because the remote contains work that you do not[27m
+[7mhint: have locally. This is usually caused by another repository pushing to[27m
+[7mhint: the same ref. If you want to integrate the remote changes, use[27m
+[7mhint: 'git pull' before pushing again.[27m
+[7mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[27m
+[7mclementina@ClementinaImpar:~/Linux-Internship/Day-6-Linux$[27m[A[A[A[A[A[A[A[A[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[CTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[1Pclementina@ClementinaImpar:~/Linux-Internship/Day-6-Linux[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ce pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[1Pclementina@ClementinaImpar:~/Linux-Internship/Day-6-Linux[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7m— Networking and pack[27m[7ma[27m[7mge management[27m[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C— Networking and package management"
+[?2004l[main 168c557] day 6— Networking and package management
+ 1 file changed, 123 insertions(+)
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote changes, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [7mgit pull --r[27m[7me[27m[7mbase origin main[27m[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git pull --rebase origin main
+[?2004lerror: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [7mgit status[27m
+[7mgit branch -vv[27m
+[7mgit log --oneline --graph --all -10[27m[A[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git status
+git branch -vv
+git log --oneline --graph --all -10
+[?2004lOn branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   day6_session.log[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?1h=* [32mmain[m 168c557 [[34morigin/main[m: ahead 2] day 6— Networking and package man[m [32m[m[34m[magement[m
+[K[?1l>[?1h[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7m— Networking and pack[27m[7ma[27m[7mge management[27m[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C— Networking and package management"
+[?2004l[main 168c557] day 6— Networking and package management
+ 1 file changed, 123 insertions(+)
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote changes, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [K]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [7mgit pull --r[27m[7me[27m[7mbase origin main[27m[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git pull --rebase origin main
+[?2004lerror: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [7mgit status[27m
+[7mgit branch -vv[27m
+[7mgit log --oneline --graph --all -10[27m[A[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git status
+git branch -vv
+git log --oneline --graph --all -10
+[?2004lOn branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   day6_session.log[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?1h=* [32mmain[m 168c557 [[34morigin/main[m: ahead 2] day 6— Networking and package man[m [32m[m[34m[magement[m
+[K[?1l>[?1h=* [33m168c557[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m day 6— Networking and package management[m
+* [33mba19302[m  Day -6 — Networking and package management[m
+* [33m77edcbe[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m  added screenshots[m
+* [33mda47f20[m Delete Day-5-Linux/readme.md[m
+* [33m56be706[m  readme file[m
+* [33m0007952[m Day 5 -– Linux Process Management and Services[m
+* [33m
