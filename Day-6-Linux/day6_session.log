@@ -5235,3 +5235,126 @@ Changes not staged for commit:
 [?2004lexit
 
 Script done on 2026-12-02 13:04:53+00:00 [COMMAND_EXIT_CODE="0"]
+[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7m  ../Day-5-Linux/worker.log[27m  ../Day-5-Linux/worker.log
+[?2004l[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   ../Day-5-Linux/worker.log[m
+	[32mnew file:   day6_session.log[m
+	[32mnew file:   page.html[m
+	[32mnew file:   page_wget.html[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   day6_session.log[m
+
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git add [7m day6_session.log[27m day6_session.log
+[?2004l[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git [K[K[K[Kexit
+[?2004lexit
+Script done.
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   ../Day-5-Linux/worker.log[m
+	[32mnew file:   day6_session.log[m
+	[32mnew file:   page.html[m
+	[32mnew file:   page_wget.html[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   day6_session.log[m
+
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git add [7m day6_session.log[27m day6_session.log
+[?2004l[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git staus[K[Ktus
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   ../Day-5-Linux/worker.log[m
+	[32mnew file:   day6_session.log[m
+	[32mnew file:   page.html[m
+	[32mnew file:   page_wget.html[m
+
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git commit -m " Day -5[K6 [7m— Networking and p[27m[7ma[27m[7mckage management[27m[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C— Networking and package management"
+[?2004l[main ba19302]  Day -6 — Networking and package management
+ 4 files changed, 5633 insertions(+)
+ create mode 100644 Day-6-Linux/day6_session.log
+ create mode 100644 Day-6-Linux/page.html
+ create mode 100644 Day-6-Linux/page_wget.html
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote chaunstage)
+	[32mmodified:   ../Day-5-Linux/worker.log[m
+	[32mnew file:   day6_session.log[m
+	[32mnew file:   page.html[m
+	[32mnew file:   page_wget.html[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   day6_session.log[m
+
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git add [7m day6_session.log[27m day6_session.log
+[?2004l[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git [K[K[K[Kexit
+[?2004lexit
+Script done.
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   ../Day-5-Linux/worker.log[m
+	[32mnew file:   day6_session.log[m
+	[32mnew file:   page.html[m
+	[32mnew file:   page_wget.html[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   day6_session.log[m
+
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git add [7m day6_session.log[27m day6_session.log
+[?2004l[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git staus[K[Ktus
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   ../Day-5-Linux/worker.log[m
+	[32mnew file:   day6_session.log[m
+	[32mnew file:   page.html[m
+	[32mnew file:   page_wget.html[m
+
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git commit -m " Day -5[K6 [7m— Networking and p[27m[7ma[27m[7mckage management[27m[A]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C— Networking and package management"
+[?2004l[main ba19302]  Day -6 — Networking and package management
+ 4 files changed, 5633 insertions(+)
+ create mode 100644 Day-6-Linux/day6_session.log
+ create mode 100644 Day-6-Linux/page.html
+ create mode 100644 Day-6-Linux/page_wget.html
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed to push some refs to 'https://github.com/tinac2092-ship-it/Linux-Internship.git'
+[m[33mhint: Updates were rejected because the remote contains work that you do not[m
+[33mhint: have locally. This is usually caused by another repository pushing to[m
+[33mhint: the same ref. If you want to integrate the remote changes, use[m
+[33mhint: 'git pull' before pushing again.[m
+[33mhint: See the 'Note about fast-forwards' in 'git push --help' for details.[m
+[?2004h]0;clementina@ClementinaImpar: ~/Linux-Internship/Day-6-Linux[01;32mclementina@ClementinaImpar[00m:[01;34m~/Linux-Internship/Day-6-Linux[00m$ git push origin main
+[?2004lTo https://github.com/tinac2092-ship-it/Linux-Internship.git
+ [31m! [rejected]       [m main -> main (fetch first)
+[31merror: failed 
