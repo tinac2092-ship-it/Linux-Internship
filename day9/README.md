@@ -3,7 +3,7 @@ Here is the revised Day 9 README with simple explanations of branching, merging,
 # Day 9 – Git Branching and Merging
 
 **Name:** Clementina\
-**Task:** Linux Internship, Day 9
+**Task:**, Day 9
 
 ## Objective
 
