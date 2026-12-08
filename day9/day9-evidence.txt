@@ -1,0 +1,21 @@
+  feature/about    fbcdf95 Add about page
+  feature/contact  038b859 Add contact details
+  feature/greeting 0035d16 Update greeting on feature
+* main             2f9c6bd Merge feature/contact after review
+  feature/about
+  feature/contact
+  feature/greeting
+* main
+*   2f9c6bd Merge feature/contact after review
+|\  
+| * 038b859 Add contact details
+|/  
+*   9d63b72 Merge feature/greeting and resolve conflict
+|\  
+| * 0035d16 Update greeting on feature
+* | ceac185 Update greeting on main
+|/  
+* fbcdf95 Add about page
+* a4f3b30 Initial commit
+On branch main
+nothing to commit, working tree clean
