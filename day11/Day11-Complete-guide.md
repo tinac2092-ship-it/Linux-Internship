@@ -614,4 +614,14 @@ git push
 - [ ] Learning log completed.
 - [ ] Screenshots saved.
 
+### Final Security Check
+- [ ] No passwords or PATs in the repository.
+- [ ] No private SSH keys uploaded.
+- [ ] Sensitive files added to `.gitignore`.
 
+**Final takeaway:**
+
+- Day 10 teaches how to connect your local repository to GitHub securely.
+- Day 11 teaches how developers collaborate, review changes, and merge code safely.
+
+**Remember:** Create a branch → Make changes → Commit → Push → Create PR → Review → Fix → Merge.
